@@ -1,0 +1,20 @@
+# python generated files
+__pycache__/
+*.py[oc]
+build/
+wheels/
+*.egg-info
+dist/
+
+# venv
+.venv
+venv
+
+# Testing files.
+.env
+
+# macOS droppings
+.DS_Store
+
+# idea folder, uncomment if you don't need it
+.idea
