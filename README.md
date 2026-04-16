@@ -1,5 +1,7 @@
 # TCTerm
 
+![Screenshot](./screenshot.png)
+
 TCTerm (That Composite Terminal) is a lightweight serial‑terminal application built with **PyQt6**.  
 It provides a graphical interface for receiving data from a
 serial port, featuring keyword highlighting, clickable keyword counters, and
@@ -7,6 +9,20 @@ customizable UI.
 
 ## Installation
 
+### Arch Linux
+
+TCTerm is available on the AUR as the package **tcterm**. 
+
+(Optional) Install `yay` if you don't already have it
+```bash
+sudo pacman -S base-devel git yay
+```
+Install `tcterm`:
+```bash
+yay -S tcterm
+```
+
+## Building
 ### Prerequisites
 
 - Python 3.10+ (recommended: 3.12)
@@ -37,9 +53,7 @@ pip install -r requirements.txt
 pyinstaller TCTerm.spec
 ```
 
-## Running
-
-After building with PyInstaller, run:
+4. After building with PyInstaller, run:
 
 ```shell script
 dist/TCTerm
