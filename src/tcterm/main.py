@@ -1,6 +1,6 @@
 import sys
 from PyQt6.QtWidgets import QApplication
-from src.main_window import MainWindow
+from .main_window import MainWindow
 
 def main() -> None:
     app = QApplication(sys.argv)
